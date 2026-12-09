@@ -1,0 +1,23 @@
+/* Tokens visuais. Toda cor da interface vem daqui: para trocar o destaque do site inteiro, altere apenas --accent.
+   Se mudar --accent, atualize também o fill do public/favicon.svg (SVG de favicon não lê variáveis CSS). */
+:root {
+  /* Destaque: vermelho intenso. Usar com parcimônia (ações, estados ativos, marcas de rua).
+     Contraste: sobre preto 4,6:1 e texto preto sobre ele 4,6:1 (AA). Off-white sobre ele só 3,8:1, por isso o texto fica preto. */
+  --accent: #e32636;
+  --accent-ink: #000; /* texto sobre o destaque */
+
+  --black: #000;
+  --paper: #ece9e2; /* off-white */
+  --gray-1: #1a1a1a;
+  --gray-2: #2e2e2e;
+  --gray-3: #8c8c8c; /* texto secundário sobre preto: contraste > 4.5:1 */
+
+  --font-display: 'Anton', 'Impact', 'Arial Narrow', sans-serif;
+  --font-tag: 'Permanent Marker', 'Comic Sans MS', cursive;
+  --font-body: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --line: 3px solid var(--paper);
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --max: 1400px;
+  color-scheme: dark;
+}

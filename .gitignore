@@ -1,0 +1,35 @@
+# Dependências e build
+node_modules/
+dist/
+build/
+
+# Segredos e configuração local (nunca versionar)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Vercel / ferramentas de deploy
+.vercel/
+
+# Logs e caches
+*.log
+npm-debug.log*
+.npm/
+.cache/
+.vite/
+.eslintcache
+coverage/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Arquivos locais / empacotamentos
+*.local
+*.zip
+*.tgz

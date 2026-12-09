@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+# NOINDEX TEMPORÁRIO: a indexação está bloqueada pela <meta name="robots" content="noindex, nofollow"> do index.html.
+# Não usar "Disallow: /" aqui: com o rastreio bloqueado, o buscador não leria o noindex e a URL ainda poderia aparecer nos resultados.
+# TODO (lançamento): remover a meta noindex e adicionar "Sitemap: https://DOMINIO/sitemap.xml" quando o domínio existir.
